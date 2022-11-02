@@ -24,3 +24,6 @@
 8. tomcat을 실행해서 해당 화면이 나오면 셋팅 성공!
 
 ![image](https://user-images.githubusercontent.com/51091854/199462793-98a34d7e-fcba-4939-b55f-30d4c853b4c1.png)
+
+
+-> [DB 설정하기](https://github.com/KDT3-ToyPoject-Team4/naver-pay-project/wiki/Database-Setting)
