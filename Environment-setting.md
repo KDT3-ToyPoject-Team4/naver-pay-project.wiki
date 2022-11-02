@@ -16,6 +16,8 @@
 6. Deployment에서 Artifact를 추가합니다.
 ![image](https://user-images.githubusercontent.com/51091854/199462540-ce92110f-57e4-45ea-94ee-04f72f0753ae.png)
 
+
+-> [DB 설정하기](https://github.com/KDT3-ToyPoject-Team4/naver-pay-project/wiki/Database-Setting)
 7. artifact를 추가하고 application contex를 "/"로 세팅합니다.
 ![image](https://user-images.githubusercontent.com/51091854/199462697-912ee72b-bfbb-4b3e-9c06-234341ad8aaf.png)
 
