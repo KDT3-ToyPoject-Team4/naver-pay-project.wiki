@@ -21,4 +21,6 @@
 
 ![image](https://user-images.githubusercontent.com/51091854/199469048-42a5ee47-c8db-45e7-8e2c-86c805499718.png)
 
+
+-> [DB 설정하기](https://github.com/KDT3-ToyPoject-Team4/naver-pay-project/wiki/Database-Setting)
  
